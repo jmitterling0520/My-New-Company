@@ -18,3 +18,32 @@ Date,Type,Amount,Tax Category,Description,Receipt
 2026-03-25,Expense,12.99,Travel,"Lyft ride to 3491 S Roosevelt Blvd (3.45 mi, 12m 2s) — driver Rosemika; fare + tip",Your ride with Rosemika on March 25.eml
 2026-03-20,Expense,179.80,Car and truck expenses,"Standard mileage — 248 mi × 72.5¢/mi (IRS 2026 business) — home to GRR — outbound — client travel",Your location to Gerald R. Ford International Airport - Google Maps.pdf
 2026-03-26,Expense,179.80,Car and truck expenses,"Standard mileage — 248 mi × 72.5¢/mi (IRS 2026 business) — GRR to home — return — client travel (same route as map)",Your location to Gerald R. Ford International Airport - Google Maps.pdf
+2026-04-18,Expense,20.00,Office expense,Cursor Pro subscription (AI-powered IDE) — Apr 2026,2026-04-18_Cursor_Pro.png
+2026-05-18,Expense,20.00,Office expense,Cursor Pro subscription (AI-powered IDE) — May 2026,2026-05-18_Cursor_Pro.png
+2026-06-18,Expense,20.00,Office expense,Cursor Pro subscription (AI-powered IDE) — Jun 2026,2026-06-18_Cursor_Pro.png
+2026-07-18,Expense,20.00,Office expense,Cursor Pro subscription (AI-powered IDE) — Jul 2026,2026-07-18_Cursor_Pro.png
+2026-08-18,Expense,20.00,Office expense,Cursor Pro subscription (AI-powered IDE) — Aug 2026,2026-08-18_Cursor_Pro.png
+2026-01-01,Expense,20.00,Utilities,Cell phone — Jan 2026,
+2026-02-01,Expense,20.00,Utilities,Cell phone — Feb 2026,
+2026-03-01,Expense,20.00,Utilities,Cell phone — Mar 2026,
+2026-04-01,Expense,20.00,Utilities,Cell phone — Apr 2026,
+2026-05-01,Expense,20.00,Utilities,Cell phone — May 2026,
+2026-06-01,Expense,20.00,Utilities,Cell phone — Jun 2026,
+2026-07-01,Expense,20.00,Utilities,Cell phone — Jul 2026,
+2026-08-01,Expense,20.00,Utilities,Cell phone — Aug 2026,
+2026-09-01,Expense,20.00,Utilities,Cell phone — Sep 2026,
+2026-10-01,Expense,20.00,Utilities,Cell phone — Oct 2026,
+2026-11-01,Expense,20.00,Utilities,Cell phone — Nov 2026,
+2026-12-01,Expense,20.00,Utilities,Cell phone — Dec 2026,
+2026-01-01,Expense,40.00,Utilities,Internet — Jan 2026,
+2026-02-01,Expense,40.00,Utilities,Internet — Feb 2026,
+2026-03-01,Expense,40.00,Utilities,Internet — Mar 2026,
+2026-04-01,Expense,40.00,Utilities,Internet — Apr 2026,
+2026-05-01,Expense,40.00,Utilities,Internet — May 2026,
+2026-06-01,Expense,40.00,Utilities,Internet — Jun 2026,
+2026-07-01,Expense,40.00,Utilities,Internet — Jul 2026,
+2026-08-01,Expense,40.00,Utilities,Internet — Aug 2026,
+2026-09-01,Expense,40.00,Utilities,Internet — Sep 2026,
+2026-10-01,Expense,40.00,Utilities,Internet — Oct 2026,
+2026-11-01,Expense,40.00,Utilities,Internet — Nov 2026,
+2026-12-01,Expense,40.00,Utilities,Internet — Dec 2026,
