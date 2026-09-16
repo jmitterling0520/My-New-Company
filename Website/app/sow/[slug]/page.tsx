@@ -3,6 +3,7 @@ import Navigation from '@/components/Navigation'
 import Footer from '@/components/Footer'
 import SowForm from '@/components/sow/SowForm'
 import { getSow } from '@/lib/sow/registry'
+import { resolveSowEffectiveDate } from '@/lib/sow/effective-date'
 
 export const dynamic = 'force-dynamic'
 
@@ -30,11 +31,7 @@ export default async function SowPage({ params }: PageProps) {
   }
 
   const activeSow = sow!
-  const effectiveDate = new Date().toLocaleDateString('en-US', {
-    year: 'numeric',
-    month: 'long',
-    day: 'numeric',
-  })
+  const effectiveDate = resolveSowEffectiveDate(activeSow.meta)
 
   return (
     <>

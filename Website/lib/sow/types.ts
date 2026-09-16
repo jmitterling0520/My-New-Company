@@ -11,7 +11,10 @@ export type SowMeta = {
   }
   product?: string
   engagement?: string
-  fixedFee: string
+  /** Display string for document-control Effective Date. When set, used instead of today. */
+  effectiveDate?: string
+  fixedFee?: string
+  rate?: string
   provider: string
   status: 'active' | 'archived'
 }

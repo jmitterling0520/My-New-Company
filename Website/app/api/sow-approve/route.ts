@@ -7,6 +7,7 @@ import { getSow } from '@/lib/sow/registry'
 import { getSowHtmlBuilder } from '@/lib/sow/html-registry'
 import { createSowMagicToken } from '@/lib/sow/sow-magic'
 import { getBaseUrl } from '@/lib/sow/base-url'
+import { resolveSowEffectiveDate, todayDisplayDate } from '@/lib/sow/effective-date'
 
 export async function POST(request: Request) {
   try {
@@ -44,13 +45,7 @@ export async function POST(request: Request) {
       return NextResponse.json({ error: 'SOW not found' }, { status: 404 })
     }
 
-    const approvalDate =
-      consultantDate?.trim() ||
-      new Date().toLocaleDateString('en-US', {
-        year: 'numeric',
-        month: 'long',
-        day: 'numeric',
-      })
+    const approvalDate = consultantDate?.trim() || todayDisplayDate()
     await updateSowSubmission(token, {
       approved: true,
       consultant_name: consultantName.trim(),
@@ -59,7 +54,7 @@ export async function POST(request: Request) {
       consultant_date: approvalDate,
     })
 
-    const effectiveDate = approvalDate
+    const effectiveDate = resolveSowEffectiveDate(sow.meta, approvalDate)
     const baseUrl = getBaseUrl(request)
     const html = buildHtml(
       {

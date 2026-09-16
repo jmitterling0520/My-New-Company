@@ -3,6 +3,7 @@ import { Resend } from 'resend'
 import { getSowSubmissionByToken } from '@/lib/sow/sow-storage'
 import { getSow } from '@/lib/sow/registry'
 import { getSowHtmlBuilder } from '@/lib/sow/html-registry'
+import { resolveSowEffectiveDate } from '@/lib/sow/effective-date'
 import { createSowMagicToken, verifySowMagicToken } from '@/lib/sow/sow-magic'
 import { getBaseUrl } from '@/lib/sow/base-url'
 
@@ -60,7 +61,10 @@ export async function GET(
       )
     }
 
-    const effectiveDate = sub.consultant_date || sub.client_signer_date
+    const effectiveDate = resolveSowEffectiveDate(
+      sow.meta,
+      sub.consultant_date || sub.client_signer_date
+    )
     const baseUrl = getBaseUrl(request)
     const html = buildHtml(
       {

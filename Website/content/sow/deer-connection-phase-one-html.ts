@@ -68,7 +68,7 @@ h1, h2, h3 { page-break-after: avoid; break-after: avoid; }
 <tr><td>Customer</td><td>${esc(meta.customer)}</td></tr>
 <tr><td>Customer contact</td><td>${esc(contact.name)} · ${esc(contact.email)} · ${esc(contact.phone || '')}</td></tr>
 <tr><td>Effective Date</td><td>${esc(effectiveDate)}</td></tr>
-<tr><td>Fixed fee</td><td>${esc(meta.fixedFee)}</td></tr>
+<tr><td>Fixed fee</td><td>${esc(meta.fixedFee ?? '')}</td></tr>
 <tr><td>Support</td><td>Excluded — separate Time &amp; Materials (T&amp;M) contract</td></tr>
 </table>
 

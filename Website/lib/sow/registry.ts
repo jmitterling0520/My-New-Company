@@ -7,6 +7,8 @@ import type {
 } from '@/lib/sow/types'
 import { DeerConnectionSowBody } from '@/content/sow/deer-connection-phase-one'
 import { deerConnectionMeta } from '@/content/sow/deer-connection-phase-one-meta'
+import { DeerConnectionSupportSowBody } from '@/content/sow/deer-connection-support'
+import { deerConnectionSupportMeta } from '@/content/sow/deer-connection-support-meta'
 
 export type SowUiModule = {
   meta: SowMeta
@@ -24,6 +26,10 @@ const registry: Record<string, SowUiModule> = {
   [deerConnectionMeta.slug]: {
     meta: deerConnectionMeta,
     Body: DeerConnectionSowBody,
+  },
+  [deerConnectionSupportMeta.slug]: {
+    meta: deerConnectionSupportMeta,
+    Body: DeerConnectionSupportSowBody,
   },
 }
 

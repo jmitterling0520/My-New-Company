@@ -102,8 +102,10 @@ export default function SowForm({ slug, effectiveDate }: SowFormProps) {
         <h2 className="agreement-instructions-title">Complete the fields below</h2>
         <p className="agreement-instructions-intro">
           Review this Statement of Work for <strong>{meta.customer}</strong>. Your
-          signature appears in the Customer signature block. The effective date is
-          set to today when you submit.
+          signature appears in the Customer signature block.{' '}
+          {meta.effectiveDate
+            ? `The effective date of this SOW is ${meta.effectiveDate}.`
+            : 'The effective date is set to today when you submit.'}
         </p>
         <ul className="agreement-instructions-list">
           <li>
